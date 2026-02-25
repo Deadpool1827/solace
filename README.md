@@ -7,7 +7,6 @@ Solace Auth is a simple and secure authentication system built using:
 - **MySQL (Database)**
 - **bcryptjs (Password hashing)**
 - **JWT (Token-based authentication)**
-
 This project includes:
 
 ✔ User Registration  
